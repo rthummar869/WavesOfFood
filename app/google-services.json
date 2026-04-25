@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "629309828988",
+    "project_id": "wavesoffood-e8235",
+    "storage_bucket": "wavesoffood-e8235.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629309828988:android:fb09ec2a5c29352e397ef9",
+        "android_client_info": {
+          "package_name": "com.example.wavesoffood"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkMq-h9k8Wh7f3wKXMKz2SX_waNLJKXdU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
